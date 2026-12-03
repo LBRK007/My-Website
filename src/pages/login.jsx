@@ -16,9 +16,10 @@ function Login() {
         <input type="email" placeholder="Enter your email" required />
         <input type="password" placeholder="Enter your password" required />
        <button type="submit">Login</button>
-        <Link to="/register" id="register-link">
-          Don't have an account? Register
-        </Link>
+        <p id="register-link">
+          Don't have an account?
+          <Link to="/register">Register</Link>
+        </p>
       </form>
     </div>
   );
